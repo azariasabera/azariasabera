@@ -10,7 +10,7 @@
 
 <p>
   <small>
-I'm an MSc student @ Tampere University studying Signal Processing, Machine Learning. My focus area is audio, speech and language technologies. Interested in trying new stuff, and consistently updating my knowledge.
+I'm an MSc student at Tampere University specializing in Signal Processing and Machine Learning. My interests include machine learning, statistical signal processing, and audio, visual, speech, and language processing. Always curious to learn, experiment, and explore new technologies.
   </small>
 </p>
 
