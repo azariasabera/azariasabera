@@ -2,15 +2,15 @@
   <h1 align="center">Hi 👋 I'm <span style="font-weight: bold">Azarias</span></h1>
 </p>
 
-<p align="center">
+<!--<p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=2000&center=true&vCenter=true&color=green&size=40&width=800&height=100&lines=Welcome+to+My+Workspace;" alt="Typing SVG" />
   </a>
-</p>
+</p>-->
 
 <p>
   <small>
-MSc student @ Tampere University studying Signal Processing, Machine Learning. My focus area is audio, speech and language technologies. Interested in trying new stuff, and consistently updating my knowledge.
+I'm an MSc student @ Tampere University studying Signal Processing, Machine Learning. My focus area is audio, speech and language technologies. Interested in trying new stuff, and consistently updating my knowledge.
   </small>
 </p>
 
